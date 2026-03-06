@@ -53,8 +53,8 @@ export default function DashboardPage() {
               <XAxis dataKey="epoch" stroke="hsl(215 20% 55%)" fontSize={11} />
               <YAxis stroke="hsl(215 20% 55%)" fontSize={11} />
               <Tooltip {...chartTooltipStyle} />
-              <Line type="monotone" dataKey="generator" stroke="hsl(187 92% 55%)" strokeWidth={2} dot={false} />
-              <Line type="monotone" dataKey="discriminator" stroke="hsl(199 89% 60%)" strokeWidth={2} dot={false} />
+              <Line type="monotone" dataKey="generator" stroke="hsl(330 80% 70%)" strokeWidth={2} dot={false} />
+              <Line type="monotone" dataKey="discriminator" stroke="hsl(320 72% 60%)" strokeWidth={2} dot={false} />
             </LineChart>
           </ResponsiveContainer>
         </motion.div>
