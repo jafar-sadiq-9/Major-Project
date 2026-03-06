@@ -38,8 +38,8 @@ export default function AnalyticsPage() {
             <XAxis dataKey="epoch" stroke="hsl(215 20% 55%)" fontSize={11} />
             <YAxis stroke="hsl(215 20% 55%)" fontSize={11} />
             <Tooltip {...tt} />
-            <Line type="monotone" dataKey="generator" stroke="hsl(187 92% 55%)" strokeWidth={2} dot={false} name="Generator" />
-            <Line type="monotone" dataKey="discriminator" stroke="hsl(199 89% 60%)" strokeWidth={2} dot={false} name="Discriminator" />
+            <Line type="monotone" dataKey="generator" stroke="hsl(330 80% 70%)" strokeWidth={2} dot={false} name="Generator" />
+            <Line type="monotone" dataKey="discriminator" stroke="hsl(320 72% 60%)" strokeWidth={2} dot={false} name="Discriminator" />
           </LineChart>
         </ResponsiveContainer>
       </motion.div>
