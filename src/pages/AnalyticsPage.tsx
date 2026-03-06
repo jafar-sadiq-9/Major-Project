@@ -52,7 +52,7 @@ export default function AnalyticsPage() {
             <XAxis dataKey="range" stroke="hsl(215 20% 55%)" fontSize={11} />
             <YAxis stroke="hsl(215 20% 55%)" fontSize={11} />
             <Tooltip {...tt} />
-            <Bar dataKey="count" fill="hsl(199 89% 60%)" radius={[4, 4, 0, 0]} opacity={0.8} />
+            <Bar dataKey="count" fill="hsl(320 72% 60%)" radius={[4, 4, 0, 0]} opacity={0.8} />
           </BarChart>
         </ResponsiveContainer>
       </motion.div>

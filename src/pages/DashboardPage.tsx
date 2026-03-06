@@ -78,7 +78,7 @@ export default function DashboardPage() {
                   <stop offset="95%" stopColor="hsl(320 72% 60%)" stopOpacity={0} />
                 </linearGradient>
               </defs>
-              <Area type="monotone" dataKey="accuracy" stroke="hsl(199 89% 60%)" fill="url(#accGrad)" strokeWidth={2} />
+              <Area type="monotone" dataKey="accuracy" stroke="hsl(320 72% 60%)" fill="url(#accGrad)" strokeWidth={2} />
             </AreaChart>
           </ResponsiveContainer>
         </motion.div>
