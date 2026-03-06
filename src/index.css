@@ -6,49 +6,51 @@
 
 @layer base {
   :root {
-    --background: 300 5% 7%;
-    --foreground: 310 20% 90%;
+    --background: 230 25% 9%;
+    --foreground: 220 20% 92%;
 
-    --card: 300 8% 12%;
-    --card-foreground: 310 20% 90%;
+    --card: 230 20% 14%;
+    --card-foreground: 220 20% 92%;
 
-    --popover: 300 8% 12%;
-    --popover-foreground: 310 20% 90%;
+    --popover: 230 20% 14%;
+    --popover-foreground: 220 20% 92%;
 
-    --primary: 320 72% 60%;
-    --primary-foreground: 300 5% 7%;
+    --primary: 160 84% 50%;
+    --primary-foreground: 230 25% 9%;
 
-    --secondary: 300 10% 16%;
-    --secondary-foreground: 310 20% 90%;
+    --secondary: 230 18% 20%;
+    --secondary-foreground: 220 20% 92%;
 
-    --muted: 300 10% 16%;
-    --muted-foreground: 310 12% 50%;
+    --muted: 230 18% 20%;
+    --muted-foreground: 225 15% 52%;
 
-    --accent: 320 72% 60%;
-    --accent-foreground: 300 5% 7%;
+    --accent: 270 75% 65%;
+    --accent-foreground: 230 25% 9%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 300 12% 20%;
-    --input: 300 12% 20%;
-    --ring: 320 72% 60%;
+    --border: 230 18% 22%;
+    --input: 230 18% 22%;
+    --ring: 160 84% 50%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 300 8% 5%;
-    --sidebar-foreground: 310 20% 90%;
-    --sidebar-primary: 320 72% 60%;
-    --sidebar-primary-foreground: 300 5% 7%;
-    --sidebar-accent: 300 8% 12%;
-    --sidebar-accent-foreground: 310 20% 90%;
-    --sidebar-border: 300 12% 15%;
-    --sidebar-ring: 320 72% 60%;
+    --sidebar-background: 230 25% 6%;
+    --sidebar-foreground: 220 20% 92%;
+    --sidebar-primary: 160 84% 50%;
+    --sidebar-primary-foreground: 230 25% 9%;
+    --sidebar-accent: 230 20% 14%;
+    --sidebar-accent-foreground: 220 20% 92%;
+    --sidebar-border: 230 18% 16%;
+    --sidebar-ring: 160 84% 50%;
 
-    --neon-cyan: 330 80% 70%;
-    --neon-blue: 290 60% 55%;
-    --glass: 300 8% 12%;
-    --glass-border: 300 15% 25%;
+    --neon-cyan: 175 80% 55%;
+    --neon-blue: 210 90% 60%;
+    --neon-purple: 270 75% 65%;
+    --neon-amber: 38 95% 60%;
+    --glass: 230 20% 14%;
+    --glass-border: 230 18% 26%;
   }
 }
 
@@ -72,7 +74,7 @@
     @apply glass-card transition-all duration-300;
   }
   .glass-card-hover:hover {
-    box-shadow: 0 8px 32px rgba(200, 50, 150, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(34, 211, 154, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     border-color: hsl(var(--primary) / 0.3);
     transform: translateY(-2px);
   }

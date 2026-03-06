@@ -63,6 +63,8 @@ export default {
         neon: {
           cyan: "hsl(var(--neon-cyan))",
           blue: "hsl(var(--neon-blue))",
+          purple: "hsl(var(--neon-purple))",
+          amber: "hsl(var(--neon-amber))",
         },
       },
       borderRadius: {
