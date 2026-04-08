@@ -4,16 +4,23 @@ import { Download, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CircularProgress } from "@/components/CircularProgress";
 
-export default function ResultsPage() {
+interface ResultsPageProps {
+  image: string | null;       // Masked input image
+  resultImage: string | null; // Reconstructed GAN output
+}
+
+export default function ResultsPage({ image, resultImage }: ResultsPageProps) {
   const [sliderPos, setSliderPos] = useState(50);
 
   return (
     <div className="space-y-8 max-w-5xl mx-auto">
+      {/* Header */}
       <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
         <h2 className="text-2xl font-bold text-foreground mb-1">Reconstruction Results</h2>
         <p className="text-sm text-muted-foreground">Compare masked input with AI-reconstructed output</p>
       </motion.div>
 
+      {/* Sample Cards */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         {["Masked Input", "Reconstructed Face", "Ground Truth"].map((label, i) => (
           <motion.div
@@ -36,7 +43,7 @@ export default function ResultsPage() {
         ))}
       </div>
 
-      {/* Before/After slider */}
+      {/* Before / After Slider */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -44,16 +51,28 @@ export default function ResultsPage() {
         className="glass-card p-6"
       >
         <h3 className="text-sm font-semibold text-foreground mb-4">Before / After Comparison</h3>
-        <div className="relative h-64 bg-secondary/50 rounded-lg overflow-hidden border border-border/50">
-          <div className="absolute inset-0 flex items-center justify-center text-muted-foreground text-sm">
-            Masked Image
-          </div>
-          <div
-            className="absolute inset-0 flex items-center justify-center bg-card/80 text-foreground text-sm"
-            style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
-          >
-            Reconstructed Face
-          </div>
+
+        <div className="relative h-64 rounded-lg overflow-hidden border border-border/50">
+          {/* Masked Input */}
+          {image && (
+            <img
+              src={image}
+              alt="Masked Input"
+              className="absolute top-0 left-0 w-full h-full object-cover"
+            />
+          )}
+
+          {/* GAN Output */}
+          {resultImage && (
+            <img
+              src={resultImage}
+              alt="Reconstructed Face"
+              className="absolute top-0 left-0 w-full h-full object-cover"
+              style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
+            />
+          )}
+
+          {/* Slider Input */}
           <input
             type="range"
             min="0"
@@ -62,6 +81,8 @@ export default function ResultsPage() {
             onChange={(e) => setSliderPos(Number(e.target.value))}
             className="absolute inset-0 w-full h-full opacity-0 cursor-col-resize z-10"
           />
+
+          {/* Slider Handle */}
           <div
             className="absolute top-0 bottom-0 w-0.5 bg-primary z-5"
             style={{ left: `${sliderPos}%` }}

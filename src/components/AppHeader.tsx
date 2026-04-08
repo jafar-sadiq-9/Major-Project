@@ -10,7 +10,7 @@ export function AppHeader() {
           <Brain className="w-4 h-4 text-primary-foreground" />
         </div>
         <div>
-          <h1 className="text-sm font-semibold text-foreground">AI Masked Face Reconstruction System</h1>
+          <h1 className="text-sm font-semibold text-foreground">Face Masked Reconstruction System</h1>
           <p className="text-xs text-muted-foreground">GAN + ArcFace Identity Preservation</p>
         </div>
       </div>

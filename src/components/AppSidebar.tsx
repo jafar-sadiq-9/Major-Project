@@ -14,9 +14,8 @@ import {
 const items = [
   { title: "Dashboard", url: "/", icon: LayoutDashboard },
   { title: "Upload Image", url: "/upload", icon: Upload },
-  { title: "Reconstruction Results", url: "/results", icon: Image },
-  { title: "Model Analytics", url: "/analytics", icon: BarChart3 },
-  { title: "System Logs", url: "/logs", icon: Terminal },
+
+ 
   { title: "About Project", url: "/about", icon: Info },
 ];
 
@@ -33,8 +32,8 @@ export function AppSidebar() {
           </div>
           {!collapsed && (
             <div className="overflow-hidden">
-              <p className="text-xs font-semibold text-foreground truncate">MFRS</p>
-              <p className="text-[10px] text-muted-foreground truncate">AI Platform</p>
+              <p className="text-xs font-semibold text-foreground truncate">FACE RECONSTRUCTION</p>
+              
             </div>
           )}
         </div>

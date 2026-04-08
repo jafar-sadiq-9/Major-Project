@@ -6,9 +6,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { AppLayout } from "@/components/AppLayout";
 import DashboardPage from "@/pages/DashboardPage";
 import UploadPage from "@/pages/UploadPage";
-import ResultsPage from "@/pages/ResultsPage";
-import AnalyticsPage from "@/pages/AnalyticsPage";
-import LogsPage from "@/pages/LogsPage";
+
+
 import AboutPage from "@/pages/AboutPage";
 import NotFound from "./pages/NotFound";
 
@@ -24,9 +23,8 @@ const App = () => (
           <Route element={<AppLayout />}>
             <Route path="/" element={<DashboardPage />} />
             <Route path="/upload" element={<UploadPage />} />
-            <Route path="/results" element={<ResultsPage />} />
-            <Route path="/analytics" element={<AnalyticsPage />} />
-            <Route path="/logs" element={<LogsPage />} />
+      
+          
             <Route path="/about" element={<AboutPage />} />
           </Route>
           <Route path="*" element={<NotFound />} />
